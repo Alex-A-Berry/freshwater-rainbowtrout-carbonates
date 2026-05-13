@@ -1,0 +1,12 @@
+"normality_rule","normal_ok","levene_p","var_equal","omnibus_test","posthoc_test","variable","time_mid_h"
+"all_groups_normal",TRUE,0.122695822335715,TRUE,"ANOVA","Tukey HSD","cumulative_carbonate_excretion_umol_kg",18
+"all_groups_normal",TRUE,0.162317978980334,TRUE,"ANOVA","Tukey HSD","cumulative_carbonate_excretion_umol_kg",30
+"all_groups_normal",TRUE,0.0325377056904194,FALSE,"Welch ANOVA","Games-Howell","cumulative_carbonate_excretion_umol_kg",42
+"all_groups_normal",FALSE,0.0515956216798416,TRUE,"Kruskal-Wallis","Dunn (BH)","cumulative_carbonate_excretion_umol_kg",54
+"all_groups_normal",TRUE,0.0676899698507098,TRUE,"ANOVA","Tukey HSD","cumulative_carbonate_excretion_umol_kg",66
+"all_groups_normal",TRUE,0.083948855768797,TRUE,"ANOVA","Tukey HSD","cumulative_carbonate_excretion_umol_kg",78
+"all_groups_normal",TRUE,0.0721399025082991,TRUE,"ANOVA","Tukey HSD","cumulative_carbonate_excretion_umol_kg",90
+"all_groups_normal",TRUE,0.0800924472377125,TRUE,"ANOVA","Tukey HSD","cumulative_carbonate_excretion_umol_kg",102
+"all_groups_normal",TRUE,0.076697515580596,TRUE,"ANOVA","Tukey HSD","cumulative_carbonate_excretion_umol_kg",114
+"all_groups_normal",TRUE,0.10108794810542,TRUE,"ANOVA","Tukey HSD","cumulative_carbonate_excretion_umol_kg",126
+"all_groups_normal",TRUE,0.118206089421972,TRUE,"ANOVA","Tukey HSD","cumulative_carbonate_excretion_umol_kg",138

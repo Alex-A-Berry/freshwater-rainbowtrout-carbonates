@@ -1,0 +1,3 @@
+"Effect","DFn","DFd","F","p","p<.05","ges","test","variable"
+"group",3,21,7.269,0.002,"*",0.509,"ANOVA","mol_percent_mg"
+"group",3,21,9.778,0.000307,"*",0.583,"ANOVA","sum_carbonate_excreted_umol_kg"

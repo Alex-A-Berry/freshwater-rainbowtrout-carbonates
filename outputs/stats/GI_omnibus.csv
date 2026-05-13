@@ -1,0 +1,5 @@
+"Effect","DFn","DFd","F","p","p<.05","ges","test","variable"
+"group",3,20,0.671,0.58,"",0.091,"ANOVA","intestinal_p_h"
+"group",3,20,0.417,0.742,"",0.059,"ANOVA","intestinal_tco2"
+"group",3,20,0.294,0.829,"",0.042,"ANOVA","intestinal_bicarbonate_equiv"
+"group",3,18,2.124,0.133,"",0.261,"ANOVA","stomach_p_h"

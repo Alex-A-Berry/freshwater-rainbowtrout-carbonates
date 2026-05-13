@@ -1,0 +1,12 @@
+"statistic","p.value","df","df.residual","test","variable","time_mid_h"
+2.11474832269392,0.122695822335715,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",18
+1.85352353059495,0.162317978980334,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",30
+3.40218672678634,0.0325377056904194,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",42
+2.94435150817814,0.0515956216798416,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",54
+2.68037961271079,0.0676899698507098,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",66
+2.47378529743572,0.083948855768797,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",78
+2.61903680462534,0.0721399025082991,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",90
+2.51872281408113,0.0800924472377125,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",102
+2.56020541316984,0.076697515580596,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",114
+2.2972509588829,0.10108794810542,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",126
+2.14975283982052,0.118206089421972,3,26,"Levene","cumulative_carbonate_excretion_umol_kg",138

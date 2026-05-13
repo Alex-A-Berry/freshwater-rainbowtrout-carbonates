@@ -1,0 +1,3 @@
+"normality_rule","normal_ok","levene_p","var_equal","omnibus_test","posthoc_test","variable"
+"all_groups_normal",TRUE,0.123025777640006,TRUE,"ANOVA","Tukey HSD","mol_percent_mg"
+"all_groups_normal",TRUE,0.155634218569417,TRUE,"ANOVA","Tukey HSD","sum_carbonate_excreted_umol_kg"

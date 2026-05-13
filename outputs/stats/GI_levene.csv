@@ -1,0 +1,5 @@
+"statistic","p.value","df","df.residual","test","variable"
+0.456926962656816,0.715376428806568,3,20,"Levene","intestinal_p_h"
+1.74987842039852,0.189153881098099,3,20,"Levene","intestinal_tco2"
+1.60242817396187,0.22030426879012,3,20,"Levene","intestinal_bicarbonate_equiv"
+1.23141155273412,0.327313926057823,3,18,"Levene","stomach_p_h"

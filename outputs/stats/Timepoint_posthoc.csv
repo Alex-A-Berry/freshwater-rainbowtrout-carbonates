@@ -1,0 +1,67 @@
+"term","group1","group2","null.value","estimate","conf.low","conf.high","p.adj","p.adj.signif","test","variable","time_mid_h",".y.","n1","n2","statistic","p"
+"group","Carbonate","Chloride",0,-67.7024408769507,-211.918657189841,76.5137754359395,0.579,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",18,NA,NA,NA,NA,NA
+"group","Carbonate","Phosphate",0,-303.481236204334,-470.007778823846,-136.954693584821,0.000187,"***","Tukey HSD","cumulative_carbonate_excretion_umol_kg",18,NA,NA,NA,NA,NA
+"group","Carbonate","Unmodified",0,-336.772095887845,-503.298638507358,-170.245553268332,4.49e-05,"****","Tukey HSD","cumulative_carbonate_excretion_umol_kg",18,NA,NA,NA,NA,NA
+"group","Chloride","Phosphate",0,-235.778795327383,-379.995011640273,-91.5625790144927,0.000713,"***","Tukey HSD","cumulative_carbonate_excretion_umol_kg",18,NA,NA,NA,NA,NA
+"group","Chloride","Unmodified",0,-269.069655010894,-413.285871323784,-124.853438698004,0.000137,"***","Tukey HSD","cumulative_carbonate_excretion_umol_kg",18,NA,NA,NA,NA,NA
+"group","Phosphate","Unmodified",0,-33.2908596835111,-199.817402303024,133.235682936002,0.946,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",18,NA,NA,NA,NA,NA
+"group","Carbonate","Chloride",0,-235.559219621317,-500.520988834848,29.402549592214,0.0945,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",30,NA,NA,NA,NA,NA
+"group","Carbonate","Phosphate",0,-604.445394616567,-910.39689217735,-298.493897055783,6.27e-05,"****","Tukey HSD","cumulative_carbonate_excretion_umol_kg",30,NA,NA,NA,NA,NA
+"group","Carbonate","Unmodified",0,-709.641628992897,-1015.59312655368,-403.690131432113,5.56e-06,"****","Tukey HSD","cumulative_carbonate_excretion_umol_kg",30,NA,NA,NA,NA,NA
+"group","Chloride","Phosphate",0,-368.88617499525,-633.847944208781,-103.924405781718,0.00392,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",30,NA,NA,NA,NA,NA
+"group","Chloride","Unmodified",0,-474.08240937158,-739.044178585111,-209.120640158048,0.000237,"***","Tukey HSD","cumulative_carbonate_excretion_umol_kg",30,NA,NA,NA,NA,NA
+"group","Phosphate","Unmodified",0,-105.19623437633,-411.147731937113,200.755263184454,0.782,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",30,NA,NA,NA,NA,NA
+NA,"Carbonate","Chloride",NA,-313.158296797305,-840.26200838874,213.945414794131,0.312,"ns","Games-Howell","cumulative_carbonate_excretion_umol_kg",42,"value",NA,NA,NA,NA
+NA,"Carbonate","Phosphate",NA,-857.69376540853,-1377.72903824879,-337.658492568267,0.004,"**","Games-Howell","cumulative_carbonate_excretion_umol_kg",42,"value",NA,NA,NA,NA
+NA,"Carbonate","Unmodified",NA,-984.558000254405,-1506.50258578756,-462.613414721254,0.003,"**","Games-Howell","cumulative_carbonate_excretion_umol_kg",42,"value",NA,NA,NA,NA
+NA,"Chloride","Phosphate",NA,-544.535468611225,-859.381855173155,-229.689082049295,0.000756,"***","Games-Howell","cumulative_carbonate_excretion_umol_kg",42,"value",NA,NA,NA,NA
+NA,"Chloride","Unmodified",NA,-671.3997034571,-953.865350647271,-388.93405626693,4.12e-05,"****","Games-Howell","cumulative_carbonate_excretion_umol_kg",42,"value",NA,NA,NA,NA
+NA,"Phosphate","Unmodified",NA,-126.864234845875,-355.922982346483,102.194512654733,0.347,"ns","Games-Howell","cumulative_carbonate_excretion_umol_kg",42,"value",NA,NA,NA,NA
+NA,"Carbonate","Chloride",NA,NA,NA,NA,0.378801924497819,"ns","Dunn (BH)","cumulative_carbonate_excretion_umol_kg",54,"value",6,12,-1.00339924050315,0.315668270414849
+NA,"Carbonate","Phosphate",NA,NA,NA,NA,0.00458307716081768,"**","Dunn (BH)","cumulative_carbonate_excretion_umol_kg",54,"value",6,6,-3.04959013639538,0.00229153858040884
+NA,"Carbonate","Unmodified",NA,NA,NA,NA,0.000572019809422816,"***","Dunn (BH)","cumulative_carbonate_excretion_umol_kg",54,"value",6,6,-3.90216372291452,9.53366349038027e-05
+NA,"Chloride","Phosphate",NA,NA,NA,NA,0.0177053010793659,"*","Dunn (BH)","cumulative_carbonate_excretion_umol_kg",54,"value",12,6,-2.51796413182865,0.0118035340529106
+NA,"Chloride","Unmodified",NA,NA,NA,NA,0.00138309792014607,"**","Dunn (BH)","cumulative_carbonate_excretion_umol_kg",54,"value",12,6,-3.50243131119023,0.000461032640048689
+NA,"Phosphate","Unmodified",NA,NA,NA,NA,0.393895815382726,"ns","Dunn (BH)","cumulative_carbonate_excretion_umol_kg",54,"value",6,6,-0.852573586519139,0.393895815382726
+"group","Carbonate","Chloride",0,-349.666368149492,-839.544294341748,140.211558042765,0.23,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",66,NA,NA,NA,NA,NA
+"group","Carbonate","Phosphate",0,-918.819749809002,-1484.48205492331,-353.157444694693,0.000769,"***","Tukey HSD","cumulative_carbonate_excretion_umol_kg",66,NA,NA,NA,NA,NA
+"group","Carbonate","Unmodified",0,-1165.11029342385,-1730.77259853816,-599.447988309545,3.45e-05,"****","Tukey HSD","cumulative_carbonate_excretion_umol_kg",66,NA,NA,NA,NA,NA
+"group","Chloride","Phosphate",0,-569.153381659511,-1059.03130785177,-79.2754554672545,0.0183,"*","Tukey HSD","cumulative_carbonate_excretion_umol_kg",66,NA,NA,NA,NA,NA
+"group","Chloride","Unmodified",0,-815.443925274362,-1305.32185146662,-325.565999082106,0.000577,"***","Tukey HSD","cumulative_carbonate_excretion_umol_kg",66,NA,NA,NA,NA,NA
+"group","Phosphate","Unmodified",0,-246.290543614852,-811.952848729161,319.371761499458,0.636,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",66,NA,NA,NA,NA,NA
+"group","Carbonate","Chloride",0,-347.788136465882,-859.999862050973,164.423589119208,0.268,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",78,NA,NA,NA,NA,NA
+"group","Carbonate","Phosphate",0,-913.709093889825,-1505.1602491871,-322.257938592556,0.00135,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",78,NA,NA,NA,NA,NA
+"group","Carbonate","Unmodified",0,-1175.97693937654,-1767.42809467381,-584.525784079272,5.72e-05,"****","Tukey HSD","cumulative_carbonate_excretion_umol_kg",78,NA,NA,NA,NA,NA
+"group","Chloride","Phosphate",0,-565.920957423943,-1078.13268300903,-53.7092318388526,0.0263,"*","Tukey HSD","cumulative_carbonate_excretion_umol_kg",78,NA,NA,NA,NA,NA
+"group","Chloride","Unmodified",0,-828.18880291066,-1340.40052849575,-315.977077325569,0.00081,"***","Tukey HSD","cumulative_carbonate_excretion_umol_kg",78,NA,NA,NA,NA,NA
+"group","Phosphate","Unmodified",0,-262.267845486717,-853.719000783986,329.183309810553,0.622,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",78,NA,NA,NA,NA,NA
+"group","Carbonate","Chloride",0,-360.758597273657,-884.021738675621,162.504544128307,0.256,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",90,NA,NA,NA,NA,NA
+"group","Carbonate","Phosphate",0,-909.690517825508,-1513.90274891637,-305.478286734642,0.00178,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",90,NA,NA,NA,NA,NA
+"group","Carbonate","Unmodified",0,-1190.71205141634,-1794.92428250721,-586.499820325474,6.49e-05,"****","Tukey HSD","cumulative_carbonate_excretion_umol_kg",90,NA,NA,NA,NA,NA
+"group","Chloride","Phosphate",0,-548.931920551851,-1072.19506195382,-25.6687791498875,0.0372,"*","Tukey HSD","cumulative_carbonate_excretion_umol_kg",90,NA,NA,NA,NA,NA
+"group","Chloride","Unmodified",0,-829.953454142683,-1353.21659554465,-306.690312740719,0.00101,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",90,NA,NA,NA,NA,NA
+"group","Phosphate","Unmodified",0,-281.021533590832,-885.233764681698,323.190697500034,0.586,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",90,NA,NA,NA,NA,NA
+"group","Carbonate","Chloride",0,-357.984968193971,-886.330794673399,170.360858285457,0.27,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",102,NA,NA,NA,NA,NA
+"group","Carbonate","Phosphate",0,-892.426837872602,-1502.50804815883,-282.345627586376,0.0024,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",102,NA,NA,NA,NA,NA
+"group","Carbonate","Unmodified",0,-1185.46762242442,-1795.54883271065,-575.386412138195,7.9e-05,"****","Tukey HSD","cumulative_carbonate_excretion_umol_kg",102,NA,NA,NA,NA,NA
+"group","Chloride","Phosphate",0,-534.441869678631,-1062.78769615806,-6.09604319920322,0.0467,"*","Tukey HSD","cumulative_carbonate_excretion_umol_kg",102,NA,NA,NA,NA,NA
+"group","Chloride","Unmodified",0,-827.48265423045,-1355.82848070988,-299.136827751022,0.00116,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",102,NA,NA,NA,NA,NA
+"group","Phosphate","Unmodified",0,-293.040784551819,-903.121994838045,317.040425734407,0.56,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",102,NA,NA,NA,NA,NA
+"group","Carbonate","Chloride",0,-355.610085578362,-886.789002110265,175.568830953541,0.28,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",114,NA,NA,NA,NA,NA
+"group","Carbonate","Phosphate",0,-886.451011231272,-1499.80359212637,-273.098430336177,0.00271,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",114,NA,NA,NA,NA,NA
+"group","Carbonate","Unmodified",0,-1189.65427603097,-1803.00685692606,-576.301695135871,8.1e-05,"****","Tukey HSD","cumulative_carbonate_excretion_umol_kg",114,NA,NA,NA,NA,NA
+"group","Chloride","Phosphate",0,-530.84092565291,-1062.01984218481,0.337990878992741,0.0502,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",114,NA,NA,NA,NA,NA
+"group","Chloride","Unmodified",0,-834.044190452605,-1365.22310698451,-302.865273920702,0.00113,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",114,NA,NA,NA,NA,NA
+"group","Phosphate","Unmodified",0,-303.203264799695,-916.55584569479,310.149316095401,0.537,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",114,NA,NA,NA,NA,NA
+"group","Carbonate","Chloride",0,-352.432453288562,-888.995037686192,184.130131109067,0.295,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",126,NA,NA,NA,NA,NA
+"group","Carbonate","Phosphate",0,-878.308583259456,-1497.87768833756,-258.73947818135,0.00329,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",126,NA,NA,NA,NA,NA
+"group","Carbonate","Unmodified",0,-1173.91101000884,-1793.48011508695,-554.341904930735,0.000112,"***","Tukey HSD","cumulative_carbonate_excretion_umol_kg",126,NA,NA,NA,NA,NA
+"group","Chloride","Phosphate",0,-525.876129970894,-1062.43871436852,10.6864544267356,0.0562,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",126,NA,NA,NA,NA,NA
+"group","Chloride","Unmodified",0,-821.478556720279,-1358.04114111791,-284.915972322649,0.00149,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",126,NA,NA,NA,NA,NA
+"group","Phosphate","Unmodified",0,-295.602426749385,-915.17153182749,323.966678328721,0.566,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",126,NA,NA,NA,NA,NA
+"group","Carbonate","Chloride",0,-350.676528464632,-890.327988362127,188.974931432863,0.304,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",138,NA,NA,NA,NA,NA
+"group","Carbonate","Phosphate",0,-877.810243399731,-1500.94607468052,-254.674412118944,0.00349,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",138,NA,NA,NA,NA,NA
+"group","Carbonate","Unmodified",0,-1162.92715613578,-1786.06298741657,-539.791324854993,0.000137,"***","Tukey HSD","cumulative_carbonate_excretion_umol_kg",138,NA,NA,NA,NA,NA
+"group","Chloride","Phosphate",0,-527.133714935099,-1066.78517483259,12.5177449623958,0.0573,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",138,NA,NA,NA,NA,NA
+"group","Chloride","Unmodified",0,-812.250627671148,-1351.90208756864,-272.599167773653,0.00178,"**","Tukey HSD","cumulative_carbonate_excretion_umol_kg",138,NA,NA,NA,NA,NA
+"group","Phosphate","Unmodified",0,-285.116912736049,-908.252744016835,338.018918544738,0.599,"ns","Tukey HSD","cumulative_carbonate_excretion_umol_kg",138,NA,NA,NA,NA,NA

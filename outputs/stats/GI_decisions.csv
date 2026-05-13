@@ -1,0 +1,5 @@
+"normality_rule","normal_ok","levene_p","var_equal","omnibus_test","posthoc_test","variable"
+"all_groups_normal",TRUE,0.715376428806568,TRUE,"ANOVA",NA,"intestinal_p_h"
+"all_groups_normal",TRUE,0.189153881098099,TRUE,"ANOVA",NA,"intestinal_tco2"
+"all_groups_normal",TRUE,0.22030426879012,TRUE,"ANOVA",NA,"intestinal_bicarbonate_equiv"
+"all_groups_normal",TRUE,0.327313926057823,TRUE,"ANOVA",NA,"stomach_p_h"

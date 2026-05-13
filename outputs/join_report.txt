@@ -1,0 +1,16 @@
+JOIN REPORT
+===========
+Fish in feed: 30
+Flux values used: 12, 24, 36, 48, 60, 72, 84, 96, 108, 120, 132
+
+Rows in master: 330
+Rows with TAC carbonate: 270
+Rows with TAC titration volume: 270
+Rows with cations Mg: 220
+Rows with cations Ca: 228
+
+Fish IDs present in feed but missing entirely from TAC:
+
+
+Fish IDs present in feed but missing entirely from cations:
+

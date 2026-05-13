@@ -1,0 +1,4 @@
+"term","group1","group2","null.value","estimate","conf.low","conf.high","p.adj","p.adj.signif","test","variable"
+"group","Carbonate","Chloride",0,-5.93358272568702,-19.3924532543648,7.52528780299073,0.509,"ns","Tukey HSD","pct_extra_ca_excreted_as_carbonate"
+"group","Carbonate","Phosphate",0,-16.7686605005431,-32.2317254812698,-1.30559551981631,0.0325,"*","Tukey HSD","pct_extra_ca_excreted_as_carbonate"
+"group","Chloride","Phosphate",0,-10.835077774856,-23.2678498112087,1.59769426149664,0.0935,"ns","Tukey HSD","pct_extra_ca_excreted_as_carbonate"

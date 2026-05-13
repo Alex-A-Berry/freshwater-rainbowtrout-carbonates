@@ -1,0 +1,12 @@
+"Effect","DFn","DFd","F","p","p<.05","ges","test","variable","time_mid_h",".y.","n","statistic","method","df"
+"group",3,26,17.071,2.48e-06,"*",0.663,"ANOVA","cumulative_carbonate_excretion_umol_kg",18,NA,NA,NA,NA,NA
+"group",3,26,18.359,1.33e-06,"*",0.679,"ANOVA","cumulative_carbonate_excretion_umol_kg",30,NA,NA,NA,NA,NA
+NA,3,12.2050584252746,NA,1.45e-05,NA,NA,"Welch ANOVA","cumulative_carbonate_excretion_umol_kg",42,"value",30,25.77,"Welch ANOVA",NA
+NA,NA,NA,NA,6.94e-05,NA,NA,"Kruskal-Wallis","cumulative_carbonate_excretion_umol_kg",54,"value",30,21.8698924731183,"Kruskal-Wallis",3
+"group",3,26,14.064,1.21e-05,"*",0.619,"ANOVA","cumulative_carbonate_excretion_umol_kg",66,NA,NA,NA,NA,NA
+"group",3,26,13.025,2.19e-05,"*",0.6,"ANOVA","cumulative_carbonate_excretion_umol_kg",78,NA,NA,NA,NA,NA
+"group",3,26,12.547,2.91e-05,"*",0.591,"ANOVA","cumulative_carbonate_excretion_umol_kg",90,NA,NA,NA,NA,NA
+"group",3,26,12.091,3.84e-05,"*",0.582,"ANOVA","cumulative_carbonate_excretion_umol_kg",102,NA,NA,NA,NA,NA
+"group",3,26,12.005,4.04e-05,"*",0.581,"ANOVA","cumulative_carbonate_excretion_umol_kg",114,NA,NA,NA,NA,NA
+"group",3,26,11.471,5.63e-05,"*",0.57,"ANOVA","cumulative_carbonate_excretion_umol_kg",126,NA,NA,NA,NA,NA
+"group",3,26,11.178,6.78e-05,"*",0.563,"ANOVA","cumulative_carbonate_excretion_umol_kg",138,NA,NA,NA,NA,NA
